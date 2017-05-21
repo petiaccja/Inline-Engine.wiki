@@ -16,21 +16,20 @@
 - Opening braces same line 
 - Don't be retard
 
-**Member ordering**
-
-class C { 
-// private typedefs, classes, constexprs, friends, etc. 
-public: 
-// constructor -> operator= -> indexers -> public interface 
-protected:
-// protected member functions
-protected:
-// protected member variables
-private:
-// funtcions
-private:
-// variables
-};
+**Member ordering**  
+class C {  
+// private typedefs, classes, constexprs, friends, etc.  
+public:  
+// constructor -> operator= -> indexers -> public interface  
+protected:  
+// protected member functions  
+protected:  
+// protected member variables  
+private:  
+// funtcions  
+private:  
+// variables  
+};  
 
 **Namespaces**
 Whole project in "inl"
