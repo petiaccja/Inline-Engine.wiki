@@ -1,4 +1,4 @@
-### Code style
+## Code style
 **Naming**
 - Variables: camelCase
 - Functions: PascalCase
@@ -39,3 +39,7 @@ private:
 
 **Documentation**  
 XML Doc comments: /// <tag> Text </tag>
+
+## Maths conventions
+**Coordinate spaces:**
+World: right handed, x -> right, y -> forward, z-> up
