@@ -17,6 +17,7 @@
 - Don't be retard
 
 **Member ordering**
+
 class C { 
 // private typedefs, classes, constexprs, friends, etc. 
 public: 
