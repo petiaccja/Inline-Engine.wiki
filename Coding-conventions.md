@@ -43,8 +43,8 @@ XML Doc comments: /// <tag> Text </tag>
 ## Maths conventions
 **Coordinate spaces:**  
 Axis designation:  
-|        | Handedness | X     | Y       | Z       |
-|--------|------------|-------|---------|---------|
-| World  | Right      | Right | Forward | Up      |
-| Camera | Left       | Right | Up      | Forward |
-| NDC    | Left       | Right | Up      | Forward |
+|--------| Handedness | X---- | Y------ | Z------ |  
+|--------|------------|-------|---------|---------|  
+| World- | Right----- | Right | Forward | Up----- |  
+| Camera | Left------ | Right | Up----- | Forward |  
+| NDC--- | Left------ | Right | Up----- | Forward |  
