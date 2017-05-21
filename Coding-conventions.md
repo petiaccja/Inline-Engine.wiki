@@ -17,6 +17,7 @@
 - Don't be retard
 
 **Member ordering**  
+```c++
 class C {  
 // private typedefs, classes, constexprs, friends, etc.  
 public:  
@@ -30,10 +31,11 @@ private:
 private:  
 // variables  
 };  
+```
 
-**Namespaces**
-Whole project in "inl"
-Namespace for each module: e.g. inl::gxeng, inl::gxapi
+**Namespaces**  
+- Whole project in "inl"  
+- Namespace for each module: e.g. inl::gxeng, inl::gxapi  
 
-**Documentation**
+**Documentation**  
 XML Doc comments: /// <tag> Text </tag>
