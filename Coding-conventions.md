@@ -1,25 +1,26 @@
 ### Coding style
 **Naming**
-Variables: camelCase
-Functions: PascalCase
-Class Members: m_camelCase
-POD Struct Members: camelCase
-Member Funcions: PascalCase
-Enums: ePascalCase
-Enum Constants: ALL_CAPS
-
-File Names: CamelCase
+- Variables: camelCase
+- Functions: PascalCase
+- Class Members: m_camelCase
+- POD Struct Members: camelCase
+- Member Funcions: PascalCase
+- Enums: ePascalCase
+- Enum Constants: ALL_CAPS
+- File Names: CamelCase
 
 **Indentation**
-1 tab
-Opening braces same line
-Don't be retard
+- 1 tab per indent
+- Set tabs to 4 spaces 
+- Mix tabs & spaces for fine alignment
+- Opening braces same line 
+- Don't be retard
 
 **Member ordering**
-class C {
-// private typedefs, classes, constexprs, friends, etc.
-public:
-// constructor -> operator= -> indexers -> public interface
+class C { 
+// private typedefs, classes, constexprs, friends, etc. 
+public: 
+// constructor -> operator= -> indexers -> public interface 
 protected:
 // protected member functions
 protected:
