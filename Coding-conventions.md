@@ -1,4 +1,4 @@
-### Coding style
+### Code style
 **Naming**
 - Variables: camelCase
 - Functions: PascalCase
@@ -19,17 +19,17 @@
 **Member ordering**  
 ```c++
 class C {  
-// private typedefs, classes, constexprs, friends, etc.  
+    // private typedefs, classes, constexprs, friends, etc.  
 public:  
-// constructor -> operator= -> indexers -> public interface  
+    // constructor -> operator= -> indexers -> public interface  
 protected:  
-// protected member functions  
+    // protected member functions  
 protected:  
-// protected member variables  
+    // protected member variables  
 private:  
-// funtcions  
+    // funtcions  
 private:  
-// variables  
+    // variables  
 };  
 ```
 
