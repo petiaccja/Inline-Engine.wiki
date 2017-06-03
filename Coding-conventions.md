@@ -8,6 +8,8 @@
 - Enums: ePascalCase
 - Enum Constants: ALL_CAPS
 - File Names: CamelCase
+- template argument (non-class): PascalCase
+- constexpr: ALL_CAPS if publicly exposed, your choice if internal only 
 
 **Indentation**
 - 1 tab per indent
@@ -34,11 +36,13 @@ private:
 ```
 
 **Namespaces**  
-- Whole project in "inl"  
-- Namespace for each module: e.g. inl::gxeng, inl::gxapi  
+- Everything inside "inl"  
+- Namespace for each module: e.g. inl::gxeng, inl::gxapi
+- Maths in "inl" directly
 
 **Documentation**  
-XML Doc comments: /// <tag> Text </tag>
+XML Doc comments: /// &lt;tag&gt; Text &lt;/tag&gt;
+Recommended tags: https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/xmldoc/recommended-tags-for-documentation-comments
 
 ## Maths conventions
 **Coordinate spaces:**  
@@ -50,3 +54,17 @@ Axis designation:
 | Camera | Left------ | Right | Up----- | Forward |  
 | NDC--- | Left------ | Right | Up----- | Forward |  
 ```
+**Matrix layout:**
+SSE: row-major
+Packed: row-major
+Shader: row-major
+*Never explicitly specify layout in shaders!*
+*Do not index matrices in a way that depends on layout (i.e. vector of first 4 elements in memory)!
+
+**Multiplication order:**
+The vector is followed by the matrix:
+```
+vector' = vector*MATRIX1*MATRIX2*MATRIX3
+```
+This way, the order in which transforms are applied aligns with left-to-right reading.
+Matrix functions are automatically configured to generate such matrices.
