@@ -68,3 +68,8 @@ vector' = vector*MATRIX1*MATRIX2*MATRIX3
 ```
 This way, the order in which transforms are applied aligns with left-to-right reading.  
 Matrix functions are automatically configured to generate such matrices.  
+
+**Quaternions:**  
+Mathematical quaternion multiplication is used, thus  
+q = q2*q1
+denotes the rotation q1 followed by the rotation q2.
