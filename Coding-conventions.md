@@ -59,7 +59,7 @@ SSE: row-major
 Packed: row-major  
 Shader: row-major  
 *Never explicitly specify layout in shaders!*  
-*Do not index matrices in a way that depends on layout (i.e. vector of first 4 elements in memory)!  
+*Do not index matrices in a way that depends on layout (i.e. vector of first 4 elements in memory)!*  
 
 **Multiplication order:**  
 The vector is followed by the matrix:
