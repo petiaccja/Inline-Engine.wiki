@@ -41,7 +41,7 @@ private:
 - Maths in "inl" directly
 
 **Documentation**  
-XML Doc comments: /// &lt;tag&gt; Text &lt;/tag&gt;
+XML Doc comments: /// &lt;tag&gt; Text &lt;/tag&gt;  
 Recommended tags: https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/xmldoc/recommended-tags-for-documentation-comments
 
 ## Maths conventions
