@@ -3,3 +3,4 @@
   - [Naming, formatting](https://github.com/petiaccja/Inline-Engine/wiki/Coding-guide-naming)
   - [Maths](https://github.com/petiaccja/Inline-Engine/wiki/Coding-guide-maths)
   - [Error handling](https://github.com/petiaccja/Inline-Engine/wiki/Coding-guide-error)
+  - [C++ best practices](https://github.com/petiaccja/Inline-Engine/wiki/Coding-guide-Cpp-practices)
