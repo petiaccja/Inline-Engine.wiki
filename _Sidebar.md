@@ -1,2 +1,5 @@
-- [https://github.com/petiaccja/Inline-Engine/wiki](Home)
-- [https://github.com/petiaccja/Inline-Engine/wiki/Coding-conventions](Home)
+- [Home](https://github.com/petiaccja/Inline-Engine/wiki
+- Coding style guide
+  - [Naming, formatting](https://github.com/petiaccja/Inline-Engine/wiki/Coding-guide-naming)
+  - [Maths](https://github.com/petiaccja/Inline-Engine/wiki/Coding-guide-maths)
+  - [Error handling](https://github.com/petiaccja/Inline-Engine/wiki/Coding-guide-error)
