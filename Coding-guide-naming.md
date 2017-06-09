@@ -1,4 +1,6 @@
 ## Code style
+The engine follows the code styling described on this page. Examples can be found in core file of the graphics engine, such as Scheduler, Pipeline, Command lists, Binder, Memory management.
+
 **Naming**
 - Variables: camelCase
 - Functions: PascalCase
