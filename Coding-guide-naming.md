@@ -37,6 +37,28 @@ private:
 };  
 ```
 
+**Includes**
+- Externals and module root directory added to include path
+- Files of the same module \#include each-other via ""
+- Externals, files of another module and system headers are \#included via <>
+Example:
+```c++
+[#pragma once] // use pragma once for headers, NO ifdef include guards
+
+// first include current module's files
+#include "GraphicsCommandList.hpp"
+#include "Misc/Utility.hpp"
+
+// then other modules' files
+#include <GraphicsApi/IGraphicsApi.hpp>
+#include <BaseLibrary/Any.hpp>
+
+// and finally system headers
+#include <cmath>
+#include <Bullet/RigidBody.hpp>
+```
+The order of includes is important. First, consistency never hurt anyone, second, it will show when local files forgot to include foreign module and system headers they need.
+
 **Namespaces**  
 - Everything inside "inl"  
 - Namespace for each module: e.g. inl::gxeng, inl::gxapi
