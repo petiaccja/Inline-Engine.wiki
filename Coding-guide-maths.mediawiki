@@ -49,4 +49,21 @@ Mathematical quaternion multiplication is used, thus *q = q2\*q1* denotes the ro
 
 
 ''' Our matrices look like...''' <br/>
-<math>\alpha</math>
+Scale:<br/>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\begin{bmatrix}&space;s_x&space;&&space;0&space;&&space;0&space;&&space;0\\&space;0&space;&&space;s_y&space;&&space;0&space;&&space;0\\&space;0&space;&&space;0&space;&&space;s_z&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\begin{bmatrix}&space;s_x&space;&&space;0&space;&&space;0&space;&&space;0\\&space;0&space;&&space;s_y&space;&&space;0&space;&&space;0\\&space;0&space;&&space;0&space;&&space;s_z&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" title="\begin{bmatrix} s_x & 0 & 0 & 0\\ 0 & s_y & 0 & 0\\ 0 & 0 & s_z & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}" /></a>
+
+Rotation X, Y and Z:<br/>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\begin{bmatrix}&space;1&space;&&space;0&space;&&space;0&space;&&space;0\\&space;0&space;&&space;cos(\phi)&space;&&space;sin(\phi)&space;&&space;0\\&space;0&space;&&space;-sin(\phi)&space;&&space;cos(\phi)&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\begin{bmatrix}&space;1&space;&&space;0&space;&&space;0&space;&&space;0\\&space;0&space;&&space;cos(\phi)&space;&&space;sin(\phi)&space;&&space;0\\&space;0&space;&&space;-sin(\phi)&space;&&space;cos(\phi)&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" title="\begin{bmatrix} 1 & 0 & 0 & 0\\ 0 & cos(\phi) & sin(\phi) & 0\\ 0 & -sin(\phi) & cos(\phi) & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\begin{bmatrix}&space;cos(\phi)&space;&&space;0&space;&&space;-sin(\phi)&space;&&space;0\\&space;0&space;&&space;1&space;&&space;0&space;&&space;0\\&space;sin(\phi)&space;&&space;0&space;&&space;cos(\phi)&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\begin{bmatrix}&space;cos(\phi)&space;&&space;0&space;&&space;-sin(\phi)&space;&&space;0\\&space;0&space;&&space;1&space;&&space;0&space;&&space;0\\&space;sin(\phi)&space;&&space;0&space;&&space;cos(\phi)&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" title="\begin{bmatrix} cos(\phi) & 0 & -sin(\phi) & 0\\ 0 & 1 & 0 & 0\\ sin(\phi) & 0 & cos(\phi) & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\begin{bmatrix}&space;cos(\phi)&space;&&space;sin(\phi)&space;&&space;0&space;&&space;0\\&space;-sin(\phi)&space;&&space;cos(\phi)&space;&&space;0&space;&&space;0\\&space;0&space;&&space;0&space;&&space;1&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\begin{bmatrix}&space;cos(\phi)&space;&&space;sin(\phi)&space;&&space;0&space;&&space;0\\&space;-sin(\phi)&space;&&space;cos(\phi)&space;&&space;0&space;&&space;0\\&space;0&space;&&space;0&space;&&space;1&space;&&space;0\\&space;0&space;&&space;0&space;&&space;0&space;&&space;1&space;\end{bmatrix}" title="\begin{bmatrix} cos(\phi) & sin(\phi) & 0 & 0\\ -sin(\phi) & cos(\phi) & 0 & 0\\ 0 & 0 & 1 & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}" /></a>
+
+Translation:<br/>
+
+
+View:<br/>
+
+
+Projection:<br/>
+
