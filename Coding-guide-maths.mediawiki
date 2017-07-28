@@ -32,7 +32,7 @@ SSE: row-major  <br/>
 Packed: row-major  <br/>
 Shader: row-major  <br/>
 ''Never explicitly specify layout in shaders!'' <br/>
-''Do not index matrices in a way that depends on layout (i.e. vector of first 4 elements in memory)!'' <br/>
+''Do not index matrices in a way that depends on layout (i.e. vector of first 4 elements in memory, m[0].x is forbidden)!'' <br/>
 
 
 === Multiplication order ===
