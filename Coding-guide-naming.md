@@ -49,10 +49,12 @@ Example:
 // first include current module's files
 #include "GraphicsCommandList.hpp"
 #include "Misc/Utility.hpp"
+#include "Nodes\Node_GetTime.hpp" // BACKSLASH FORBIDDEN (set VS to prefer fw slash)
 
 // then other modules' files
 #include <GraphicsApi/IGraphicsApi.hpp>
 #include <BaseLibrary/Any.hpp>
+#include "BaseLibrary/SmartPtrCast.hpp" // QUOTATION MARKS FORBIDDEN FOR IN-PATH INCLUDES
 
 // and finally system headers
 #include <cmath>
