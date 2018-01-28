@@ -10,8 +10,9 @@ These rules apply to **C++ sources** as well as **shaders**.
 - Member Funcions: PascalCase
 - Enums: ePascalCase
 - Enum Constants: ALL_CAPS
-- File Names: CamelCase
-- template argument (non-class): PascalCase
+- File Names: CamelCase.hpp/.cpp/.hlsl
+- template non-type arg: template <int PascalCase>
+- template type arg: template <class T/U/T1/T2/Type/TypeT> depending on what fits
 - constexpr: ALL_CAPS if publicly exposed, your choice if internal only 
 
 **Indentation**
