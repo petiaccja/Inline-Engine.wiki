@@ -7,7 +7,7 @@ Exclusive rights of Ricsi:
 
 Collaborative rights of Ricsi:
 - request or implement features in the base library; naming, design, interface and directory placement must be approved or set by Péter
-- design the external interface of maintained modules; the design will be approved as long as it does not tightly couple modules and does not introduce bidirectional or circular module dependencies
+- design the external interface of maintained modules; the design will be approved as long as it does not tightly couple modules and does not introduce bidirectional or circular module dependencies (not arguable)
 - propose additions to the math library, especially 2D geometry useful for GUI applications
 - request third party libraries to be added to externals
 
