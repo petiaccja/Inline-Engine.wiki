@@ -12,9 +12,9 @@ Collaborative rights of Ricsi:
 
 Duties of Ricsi:
 - follow the coding standard provided in inline engine wiki, which includes but is not limited to:
--- naming conventions
--- exception handling
--- smart pointers and RAII
--- error handling with assertions
--- usage of language features, particularly C++11, 14 and 17
+  - naming conventions
+  - exception handling
+  - smart pointers and RAII
+  - error handling with assertions
+  - usage of language features, particularly C++11, 14 and 17
 - accept decisions on how engine code is distributed into modules
